@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: #353535;
+}
+.container{
+    position: relative;
+    width: 380px;
+    height: 420px;
+    background: #000000;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.container::before{
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 420px;
+    background: linear-gradient(0deg, transparent, #ff00ff, #5900ff);
+    top: -50%;
+    left: -50%;
+    transform-origin: bottom right;
+    animation: anime 7s linear infinite;
+}
+.container::after{
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 420px;
+    background-color: linear-gradient(0deg, transparent, #2376f5, #2376f5);
+    top: -50%;
+    left: -50%;
+    transform-origin: bottom-right;
+    animation: anime 7s linear infinite;
+}
+@keyframes anime{
+    100%{
+        transform: rotate(360deg);
+    }
+}
